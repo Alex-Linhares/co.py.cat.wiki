@@ -1,6 +1,6 @@
-Distributed Parallel Terraced Scan
+**Distributed Parallel Terraced Scan**
 
-Lucas Saldyt & Alexandre Linhares
+_Lucas Saldyt_ & _Alexandre Linhares_
 
 This projects stems from Mitchell's (1993) and Hofstadter & FARG (1995).  The goals of this project are twofold: 
 
